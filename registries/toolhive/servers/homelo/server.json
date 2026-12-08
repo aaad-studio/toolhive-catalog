@@ -1,0 +1,85 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.stacklok": {
+        "https://homelo.app/api/mcp": {
+          "custom_metadata": {
+            "author": "Homelo (Studio 073X e.K.)",
+            "homepage": "https://homelo.app/en/ai-agents",
+            "license": "MIT"
+          },
+          "oauth_config": {
+            "authorize_url": "https://homelo.app/api/oauth/authorize",
+            "token_url": "https://homelo.app/api/oauth/token",
+            "use_pkce": true
+          },
+          "overview": "## Homelo (Remote)\n\nHomelo is a marketplace for rooms, flat shares and apartments across Europe that is free for people searching and listing. This remote MCP server lets an assistant search rooms in any language and show listing details and photos. With the person's consent it can also manage their listings, messages, viewings and applications. Sign-in uses OAuth 2.1 with PKCE; a free Homelo account is needed, and on the consent page the person can choose search only, which offers the search tools and nothing else.",
+          "status": "Active",
+          "tags": [
+            "remote",
+            "oauth",
+            "real-estate",
+            "housing",
+            "rooms",
+            "flatshare",
+            "europe"
+          ],
+          "tier": "Official",
+          "tools": [
+            "apply",
+            "available_viewings",
+            "book_viewing",
+            "cancel_viewing",
+            "cancel_viewing_slot",
+            "create_listing",
+            "create_viewing_slot",
+            "create_viewing_window",
+            "delete_viewing_window",
+            "get_room",
+            "invite_to_viewing",
+            "list_applications_received",
+            "list_conversations",
+            "list_places_with_rooms",
+            "list_viewing_slots",
+            "list_viewing_windows",
+            "move_viewing",
+            "my_applications",
+            "my_listings",
+            "open_application_conversation",
+            "read_conversation",
+            "search_rooms",
+            "send_message",
+            "set_listing_status",
+            "update_listing",
+            "update_viewing_slot",
+            "withdraw_application"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Search rooms and flat shares across Europe; manage listings, viewings and applications (OAuth).",
+  "icons": [
+    {
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "src": "https://raw.githubusercontent.com/stacklok/toolhive-registry/main/registries/toolhive/servers/homelo/icon.svg"
+    }
+  ],
+  "name": "io.github.stacklok/homelo",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://homelo.app/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/aaad-studio/homelo-mcp",
+    "source": "github"
+  },
+  "title": "Homelo (Remote)",
+  "version": "1.0.3"
+}
